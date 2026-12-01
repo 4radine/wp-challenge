@@ -6,7 +6,7 @@ require_once __DIR__ . '/data.php';
 require_once __DIR__ . '/fungsi.php';
 
 // Cek otomatis logout jika tidak aktif selama 15 menit (900 detik)
-$batasWaktu = 30;
+$batasWaktu = 15 * 60;
 
 if (isset($_SESSION["pengguna"])) {
     if (isset($_SESSION["aktivitas_terakhir"]) && (time() - $_SESSION["aktivitas_terakhir"]) > $batasWaktu) {
