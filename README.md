@@ -34,3 +34,21 @@ Selain fitur utama pada modul praktikum, berikut fitur tantangan yang telah diim
    Mencatat waktu aktivitas terakhir (`time()`) pada session. Jika tidak ada aktivitas selama lebih dari 15 menit (900 detik), session otomatis dihancurkan dan pengguna diarahkan kembali ke halaman login.
 
 ---
+
+## Dokumentasi Screenshot
+
+### 1. Login Gagal
+Menampilkan pesan error umum (*"Username atau password salah."*) ketika kredensial tidak sesuai.
+![Login Gagal](assets/screenshots/case-password_incorrect.png)
+
+### 2. Keranjang Berisi
+Menampilkan daftar produk di keranjang, jumlah item, potongan diskon, serta total bayar.
+![Keranjang Berisi](assets/screenshots/case-cart_filled.png)
+
+### 3. Validasi Stok Tidak Cukup
+Menampilkan pesan flash gagal saat jumlah barang yang ditambahkan/diperbarui melebihi stok produk.
+![Stok Tidak Cukup](assets/screenshots/case-stock_insufficient.png)
+
+### 4. Cookie `PHPSESSID` di DevTools
+Menampilkan cookie sesi `PHPSESSID` pada tab **Application → Cookies** di Browser DevTools.
+![Cookie PHPSESSID](assets/screenshots/case-devtool_phpsessid.png)
